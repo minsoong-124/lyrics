@@ -1,0 +1,6 @@
+{
+  "name": "숨표 가사집 — 유튜브 노래 가사·발음·해석 정리 스튜디오",
+  "description": "유튜브 음악 링크를 입력하면 원어 가사, 한국어 발음, 해석을 숨 쉬는 간격에 맞춰 정리하고 클립보드 복사 및 Word/문서 파일로 저장할 수 있는 가사 정리 앱",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
